@@ -1,0 +1,16 @@
+/* canteen/frontend/src/index.css */
+
+body {
+  margin: 0;
+  /* ... other styles ... */
+
+  /* CORRECTED BACKGROUND IMAGE CODE */
+  /* The path goes UP one directory (out of src) and then back into src/assets */
+  /* NO, that's wrong. Since index.css and assets are siblings inside src, the path is simply: */
+  background-image: url('./assets/canteen_bg.jpg'); /* <-- Use './assets/...' */
+  
+  background-size: cover; 
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
